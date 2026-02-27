@@ -1,0 +1,79 @@
+// Override react-toastify styles for First Choice Market
+// Import this after react-toastify.css so these rules take precedence
+
+.first-choice-market-toast {
+  --toastify-toast-width: 360px;
+  --toastify-toast-top: 1.25rem;
+  --toastify-toast-right: 1.25rem;
+  --toastify-color-success: #7C3AED;
+  --toastify-color-error: #E11D48;
+  --toastify-color-light: #FAFAF9;
+  --toastify-text-color-light: #292524;
+  --toastify-color-progress-success: #7C3AED;
+  --toastify-color-progress-error: #E11D48;
+  padding: 0;
+}
+
+.first-choice-market-toast .Toastify__toast-container {
+  width: var(--toastify-toast-width);
+}
+
+.first-choice-market-toast .Toastify__toast {
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(41, 37, 36, 0.12);
+  border: 1px solid rgba(41, 37, 36, 0.06);
+  padding: 14px 16px;
+  min-height: 56px;
+}
+
+.first-choice-market-toast .Toastify__toast--success {
+  background: var(--toastify-color-light);
+  color: var(--toastify-text-color-light);
+}
+
+.first-choice-market-toast .Toastify__toast--error {
+  background: var(--toastify-color-light);
+  color: var(--toastify-text-color-light);
+}
+
+.first-choice-market-toast .Toastify__toast-icon {
+  width: 28px;
+  margin-inline-end: 12px;
+}
+
+.first-choice-market-toast .Toastify__toast--success .Toastify__toast-icon {
+  color: var(--toastify-color-success);
+}
+
+.first-choice-market-toast .Toastify__toast--error .Toastify__toast-icon {
+  color: var(--toastify-color-error);
+}
+
+.first-choice-market-toast-body {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.4;
+  padding: 0;
+}
+
+.first-choice-market-toast .Toastify__close-button {
+  color: #78716C;
+  opacity: 1;
+  align-self: center;
+}
+
+.first-choice-market-toast .Toastify__close-button:hover {
+  color: #292524;
+}
+
+/* Progress bar - slim and rounded */
+.first-choice-market-toast .Toastify__progress-bar {
+  height: 3px;
+  border-radius: 0 0 12px 12px;
+}
+
+/* Remove any default pointer/arrow from library */
+.first-choice-market-toast .Toastify__toast::before,
+.first-choice-market-toast .Toastify__toast::after {
+  display: none !important;
+}

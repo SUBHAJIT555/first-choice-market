@@ -1,0 +1,75 @@
+$colors: (
+    'common': (
+        'white': #FAFAF9,
+        'black-solid': #1C1917,
+        'black': #292524,
+    ),
+    'yellow': (
+        '1': #F59E0B,
+        '2': #FBBF24,
+        '3': #D97706,
+    ),
+    'pink': (
+        '1': #E11D48,
+        '2': #BE123C,
+        '3': #F43F5E,
+        '4': #FB7185,
+    ),
+    'green': (
+        'dark': #065F46,
+        '1': #059669,
+    ),
+    'khaki': (
+        '1': #A16207,
+    ),
+    'blue': (
+        '1': #324ee7,
+    ),
+    'orange': (
+        '1': #EA580C,
+    ),
+    'heading': (
+        'primary': #1E1B4B,
+        'secondary': #312E81,
+    ),
+    'grey': (
+        '1': #F5F5F4,
+        '2': #E7E5E4,
+        '3': #D6D3D1,
+        '4': #E7E5E4,
+        '5': #D6D3D1,
+        '6': #E5E7EB,
+        '7': #F5F5F4,
+        '8': #D6D3D1,
+        '9': #E0E7FF,
+    ),
+    'text': (
+        'body': #57534E,
+        '1': #78716C,
+        '2': #57534E,
+        '3': #A8A29E,
+        '4': #78716C,
+        '5': #78716C,
+        '6': #A8A29E,
+    ),
+    'theme': (
+        'primary': #7C3AED,
+        'secondary': #5B21B6,
+        'brown': #B45309,
+        'green': #059669,
+    ),
+    'footer': (
+        'grey-1': #1E1B4B
+    ),
+    'border': (
+        'primary': #D6D3D1,
+        'secondary': #E7E5E4,
+        '3': #E5E7EB,
+        '4': #E7E5E4,
+    )
+);
+
+$white : #FAFAF9;
+$black : #292524;
+$theme-primary : #7C3AED;
+$border-primary : #D6D3D1;
