@@ -1,5 +1,5 @@
 {
-  "name": "shofy-client",
+  "name": "first-choice-market",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -45,6 +45,7 @@
     "yup": "^1.1.1"
   },
   "devDependencies": {
+    "@tailwindcss/postcss": "^4.2.1",
     "autoprefixer": "^10.4.27",
     "postcss": "^8.5.6",
     "tailwindcss": "^4.2.1",

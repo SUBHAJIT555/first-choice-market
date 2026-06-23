@@ -161,8 +161,25 @@
     & .logo{
         & .logo-dark{
             display: none;
+            filter: brightness(0);
+        }
+
+        & img{
+            width: auto;
+            height: 48px;
+            object-fit: contain;
         }
     }
+}
+
+.#{$theme-prifix}-header-area.tp-header-transparent{
+    background-color: var(--tp-common-black);
+}
+
+.#{$theme-prifix}-header-area.tp-header-sticky.header-sticky{
+    background-color: var(--tp-common-white);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
 }
 
 .tp-menu-line{

@@ -5,8 +5,9 @@ import { useDispatch, useSelector } from 'react-redux';
 import Link from 'next/link';
 // internal
 import Menus from './header-com/menus';
-import logo from '@assets/img/logo/logo.svg';
+import logo from '@assets/img/logo/first-choice-market-logo.png';
 import useSticky from '@/hooks/use-sticky';
+import { siteInfo } from '@/data/contact-info';
 import useCartInfo from '@/hooks/use-cart-info';
 import { openCartMini } from '@/redux/features/cartSlice';
 import { handleProductModal } from '@/redux/features/productModalSlice';
@@ -108,7 +109,7 @@ const HeaderTwo = ({ style_2 = false }) => {
                   <div className="col-xl-2 col-lg-5 col-md-5 col-sm-4 col-6">
                     <div className="logo">
                       <Link href="/">
-                        <Image src={logo} alt="logo" priority />
+                        <Image src={logo} alt={siteInfo.companyName} style={{ height: '48px', width: 'auto' }} priority />
                       </Link>
                     </div>
                   </div>

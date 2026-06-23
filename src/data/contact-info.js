@@ -6,7 +6,9 @@
 export const siteInfo = {
   companyName: 'First Choice Market',
   domain: 'first-choice-market.com',
+  websiteUrl: 'https://first-choice-market.com',
   tagline: 'Fresh groceries & daily essentials delivered fast.',
+  logo: '/assets/img/logo/first-choice-market-logo.png',
 };
 
 export const contactInfo = {

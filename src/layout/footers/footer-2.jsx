@@ -5,7 +5,7 @@ import Link from 'next/link';
 import social_data from '@/data/social-data';
 import contactInfo, { siteInfo } from '@/data/contact-info';
 import { Email, Location } from '@/svg';
-import logo from '@assets/img/logo/logo.svg';
+import logo from '@assets/img/logo/first-choice-market-logo.png';
 import pay from '@assets/img/footer/footer-pay.png';
 import { submitToApi } from '@/lib/submit-api';
 import { notifyError, notifySuccess } from '@/utils/toast';
@@ -40,7 +40,7 @@ const FooterTwo = () => {
                   <div className="tp-footer-widget footer-col-4-1 mb-50">
                     <div className="tp-footer-logo">
                       <Link href="/">
-                        <Image src={logo} alt="logo" />
+                        <Image src={logo} alt={siteInfo.companyName} style={{ height: '48px', width: 'auto' }} />
                       </Link>
                     </div>
                     <div className="tp-footer-widget-content">

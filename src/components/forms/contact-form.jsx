@@ -6,6 +6,7 @@ import * as Yup from "yup";
 import ErrorMsg from "../common/error-msg";
 import { notifyError, notifySuccess } from "@/utils/toast";
 import { submitToApi } from "@/lib/submit-api";
+import { siteInfo } from "@/data/contact-info";
 
 // schema
 const schema = Yup.object().shape({
@@ -50,7 +51,7 @@ const ContactForm = () => {
       <div className="tp-contact-input-wrapper">
         <div className="tp-contact-input-box">
           <div className="tp-contact-input">
-            <input {...register("name", { required: `Name is required!` })} name="name" id="name" type="text" placeholder="Shahnewaz Sakil" />
+            <input {...register("name", { required: `Name is required!` })} name="name" id="name" type="text" placeholder="Your name" />
           </div>
           <div className="tp-contact-input-title">
             <label htmlFor="name">Your Name</label>
@@ -59,7 +60,7 @@ const ContactForm = () => {
         </div>
         <div className="tp-contact-input-box">
           <div className="tp-contact-input">
-            <input {...register("email", { required: `Email is required!` })} name="email" id="email" type="email" placeholder="shofy@mail.com" />
+            <input {...register("email", { required: `Email is required!` })} name="email" id="email" type="email" placeholder={`you@${siteInfo.domain}`} />
           </div>
           <div className="tp-contact-input-title">
             <label htmlFor="email">Your Email</label>
