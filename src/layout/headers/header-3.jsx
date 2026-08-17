@@ -54,7 +54,7 @@ const HeaderThree = () => {
                         <Search />
                       </button>
                     </div>
-                    <div className="tp-header-action-item d-none d-sm-block">
+                    <div className="tp-header-action-item">
                       <Link href="/wishlist" className="tp-header-action-btn">
                         <WishlistTwo />
                         {wishlist?.length > 0 && (
@@ -62,7 +62,7 @@ const HeaderThree = () => {
                         )}
                       </Link>
                     </div>
-                    <div className="tp-header-action-item d-none d-sm-block">
+                    <div className="tp-header-action-item">
                       <button onClick={() => dispatch(openCartMini())} type="button" className="tp-header-action-btn cartmini-open-btn">
                         <CartTwo />
                         <span className="tp-header-action-badge">{quantity}</span>

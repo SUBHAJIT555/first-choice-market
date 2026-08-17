@@ -63,25 +63,25 @@ const CheckoutBillingArea = ({ register, errors }) => {
             </div>
             <div className="col-md-6">
               <div className="tp-checkout-input">
-                <label>State / Country (optional)</label>
+                <label>State (India, optional)</label>
                 <input
                   {...register("state")}
                   name="state"
                   id="state"
                   type="text"
-                  placeholder="State or Country"
+                  placeholder="Maharashtra"
                 />
               </div>
             </div>
             <div className="col-md-6">
               <div className="tp-checkout-input">
-                <label>Postcode / ZIP (optional)</label>
+                <label>PIN code (optional)</label>
                 <input
                   {...register("zipCode")}
                   name="zipCode"
                   id="zipCode"
                   type="text"
-                  placeholder="Postcode / ZIP"
+                  placeholder="400058"
                 />
               </div>
             </div>

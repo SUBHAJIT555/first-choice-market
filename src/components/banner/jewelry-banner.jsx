@@ -1,18 +1,16 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import Slider from "react-slick";
-// internal hero images per category
 import MobileAccessoriesHero from "@assets/images/HeroImages/MobileAccessoriesHero.webp";
 import SmartGadgetsHero from "@assets/images/HeroImages/SmartGadgetsHero.webp";
 import ComputerAccessoriesHero from "@assets/images/HeroImages/ComputerAccessoriesHero.webp";
 import HomeElectronicsHero from "@assets/images/HeroImages/HomeElectronicsHero.webp";
 import BooksHero from "@assets/images/HeroImages/BooksHero.webp";
 import StationeryItemsHero from "@assets/images/HeroImages/StationeryItemsHero.webp";
-import MensWearHero from "@assets/images/HeroImages/Men'sWearHero.webp";
-import WomensWearHero from "@assets/images/HeroImages/Women'sWearHero.webp";
+import MensWearHero from "@assets/images/HeroImages/MensWearHero.webp";
+import WomensWearHero from "@assets/images/HeroImages/WomensWearHero.webp";
 import KidsWearHero from "@assets/images/HeroImages/KidsWearHero.webp";
 import FashionAccessoriesHero from "@assets/images/HeroImages/FashionAccessoriesHero.webp";
-// nav icon
 import nav_icon_1 from "@assets/img/slider/4/nav/icon-1.png";
 import nav_icon_2 from "@assets/img/slider/4/nav/icon-2.png";
 import nav_icon_3 from "@assets/img/slider/4/nav/icon-3.png";
@@ -21,7 +19,6 @@ import { ArrowNextTwo, ArrowPrevTwo } from "@/svg";
 import Link from "next/link";
 import { siteInfo } from "@/data/contact-info";
 
-// slider data – 10 slides matching the 10 categories; each uses its own hero image
 const getSliderData = () => [
   {
     subtitle: siteInfo.companyName,
@@ -55,7 +52,6 @@ const getSliderData = () => [
   },
 ];
 
-// slider nav data – product categories
 const slider_nav_data = [
   {
     icon: nav_icon_1,
@@ -145,7 +141,6 @@ const JewelryBanner = () => {
   const [slider1, setSlider1] = useState(null);
   const [slider2, setSlider2] = useState(null);
 
-  //  slider setting
   const main_slider_setting = {
     infinite: true,
     slidesToShow: 1,
@@ -153,8 +148,13 @@ const JewelryBanner = () => {
     arrows: false,
     fade: true,
     centerMode: false,
+    autoplay: true,
+    autoplaySpeed: 4000,
+    pauseOnHover: true,
+    pauseOnFocus: true,
+    dots: true,
+    dotsClass: "slick-dots tp-slider-dots-4",
   };
-  // nav slider setting
   const nav_slider_setting = {
     infinite: true,
     slidesToShow: 3,
@@ -164,6 +164,24 @@ const JewelryBanner = () => {
     arrows: false,
     centerMode: false,
     focusOnSelect: true,
+    responsive: [
+      {
+        breakpoint: 992,
+        settings: {
+          vertical: false,
+          verticalSwiping: false,
+          slidesToShow: 3,
+        },
+      },
+      {
+        breakpoint: 576,
+        settings: {
+          vertical: false,
+          verticalSwiping: false,
+          slidesToShow: 2,
+        },
+      },
+    ],
   };
 
   return (
@@ -181,7 +199,7 @@ const JewelryBanner = () => {
               className="tp-slider-item-4 tp-slider-height-4 p-relative khaki-bg d-flex align-items-center"
             >
               <div className="tp-slider-thumb-4">
-                <Image src={item.img} alt="slider img" />
+                <Image src={item.img} alt={item.title} />
                 <div className="tp-slider-thumb-4-shape">
                   <span className="tp-slider-thumb-4-shape-1"></span>
                   <span className="tp-slider-thumb-4-shape-2"></span>
@@ -210,7 +228,6 @@ const JewelryBanner = () => {
           ))}
         </Slider>
 
-        {/* arrow start */}
         <div className="tp-slider-arrow-4">
           <button
             className="tp-slider-3-button-prev slick-arrow"
@@ -225,7 +242,6 @@ const JewelryBanner = () => {
             <ArrowNextTwo />
           </button>
         </div>
-        {/* arrow end */}
 
         <div className="tp-slider-nav">
           <Slider

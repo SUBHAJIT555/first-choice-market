@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 // internal
-import social_data from '@/data/social-data';
 import contactInfo, { siteInfo } from '@/data/contact-info';
 import { Email, Location } from '@/svg';
 import logo from '@assets/img/logo/first-choice-market-logo.png';
@@ -123,13 +122,6 @@ const FooterTwo = () => {
                             </div>
                           </form>
                         </div>
-                        {/* <div className="tp-footer-social-4 tp-footer-social">
-                          <h4 className="tp-footer-social-title-4">Follow Us On</h4>
-                          {social_data.map(s => <a href={s.link} key={s.id} target="_blank">
-                            <i className={s.icon}></i>
-                          </a>
-                          )}
-                        </div> */}
                       </div>
                     </div>
                   </div>
